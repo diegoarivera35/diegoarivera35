@@ -1,32 +1,18 @@
-### Hi there 👋
+### Hi there, I'm Diego Rivera Acosta
 
-🛠️ Industrial Designer & Code Enthusiast 💻
+**Cybersecurity Analyst & Detection Engineer** (`CompTIA CySA+` | `CompTIA Security+`) with a background in full-stack web development and industrial design. I focus on SIEM detection engineering, Active Directory security, log telemetry pipelines, and adversary simulation.
 
-👋 Hey there, I'm Diego Rivera Acosta! Welcome to my GitHub world where design meets code.
+#### Focus Areas
+- **Security Operations & Detection Engineering:** Building custom SPL correlation rules mapped to MITRE ATT&CK, tuning Windows Event and Sysmon telemetry, and reducing alert false positives.
+- **Systems & Full-Stack Engineering:** Applying structured systems thinking from industrial design and software development (React, Python, FastAPI) to build security labs, clinical web applications, and automated workflows.
 
-🎨 As an industrial designer by trade, I bring a unique perspective to the world of programming. I thrive on the intersection of aesthetics and functionality, turning ideas into beautifully crafted digital experiences.
+#### Technical Toolkit
+- **SIEM & Telemetry:** Splunk Enterprise (SPL), Splunk Universal Forwarder, Sysmon, Windows Event Logs (`4625`, `4769`, `4104`), Advanced Audit Policy (`auditpol`)
+- **Offensive & Defensive Security:** Active Directory, Wireshark, FlareVM, Kali Linux, Impacket, NetExec, MITRE ATT&CK
+- **Scripting & Development:** PowerShell, Bash, Python, JavaScript / TypeScript, React, Tailwind CSS, FastAPI, PostgreSQL, Docker, Git
 
-💡 My Tech Toolkit:
+#### Featured Lab
+- **[Active Directory & Splunk SIEM Detection Lab](https://github.com/diegoarivera35/ad-splunk-detection-lab):** Purple-team detection lab simulating Kerberoasting (`T1558.003`), SMB Password Spraying (`T1110.003`), and Base64-encoded PowerShell execution (`T1059.001`) across Windows Server 2022 (`DC01`), Windows 11 (`WKSTN01`), and Kali Linux with custom Splunk SPL reports.
 
-HTML & CSS for building the foundation of great user interfaces.
-JavaScript for adding interactivity and enhancing user experiences.
-React for creating dynamic and responsive web applications.
-Ruby on Rails for turning concepts into powerful web solutions.
-🔧 When I'm not sketching new design concepts, you'll find me in the code trenches, working on projects that merge form and function. From sleek web interfaces to robust applications, I'm passionate about bringing ideas to life.
-
-🌟 Let's connect and collaborate on projects that bridge the gap between design and technology. Together, we can craft the future one line of code at a time.
-
-<!--
-**diegoarivera35/diegoarivera35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Connect
+- **Portfolio:** [diegoarivera.com](https://www.diegoarivera.com)
