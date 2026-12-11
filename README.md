@@ -1,14 +1,15 @@
 ### Hi there, I'm Diego Rivera Acosta
 
-**Cybersecurity Analyst & Detection Engineer** (`CompTIA CySA+` | `CompTIA Security+`) with a background in full-stack web development and industrial design. I focus on SIEM detection engineering, Active Directory security, log telemetry pipelines, and adversary simulation.
+**Cybersecurity Analyst & Detection Engineer** (`CompTIA CySA+` | `CompTIA Security+`) with a background in full-stack web development, AWS application deployment, and industrial design. I focus on SIEM detection engineering, Active Directory security, cloud security, and adversary simulation.
 
 #### Focus Areas
 - **Security Operations & Detection Engineering:** Building custom SPL correlation rules mapped to MITRE ATT&CK, tuning Windows Event and Sysmon telemetry, and reducing alert false positives.
+- **Cloud Security (AWS):** Building on hands-on experience deploying applications on AWS to analyze cloud infrastructure from a cybersecurity perspective while pursuing AWS certifications.
 - **Systems & Full-Stack Engineering:** Applying structured systems thinking from industrial design and software development (React, Python, FastAPI) to build security labs, clinical web applications, and automated workflows.
 
 #### Technical Toolkit
 - **SIEM & Telemetry:** Splunk Enterprise (SPL), Splunk Universal Forwarder, Sysmon, Windows Event Logs (`4625`, `4769`, `4104`), Advanced Audit Policy (`auditpol`)
-- **Offensive & Defensive Security:** Active Directory, Wireshark, FlareVM, Kali Linux, Impacket, NetExec, MITRE ATT&CK
+- **Cloud & Security Tooling:** AWS (Cloud Security & App Deployment — *AWS Certifications in Progress*), Active Directory, Wireshark, FlareVM, Kali Linux, Impacket, NetExec, MITRE ATT&CK
 - **Scripting & Development:** PowerShell, Bash, Python, JavaScript / TypeScript, React, Tailwind CSS, FastAPI, PostgreSQL, Docker, Git
 
 #### Featured Lab
